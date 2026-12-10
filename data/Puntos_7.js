@@ -1,0 +1,1 @@
+var json_Puntos_7 = {"type":"FeatureCollection","name":"Puntos_7","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"id":null},"geometry":{"type":"MultiPoint","coordinates":[[-75.89216346388028,8.939163843416717]]}}]}
